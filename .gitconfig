@@ -1,0 +1,10 @@
+# This is Git's per-user configuration file.
+[user]
+	name = manuel carrillo
+	email = pipecrrll95@gmail.com
+# Please adapt and uncomment the following lines:
+#	name = unknown
+#	email = felipe@DESKTOP-EAN0690.(none)
+[core]
+	autocrlf = true
+	editor = code --wait
